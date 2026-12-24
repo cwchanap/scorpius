@@ -2,3 +2,20 @@
 .DS_Store
 .worktrees/
 /test_output
+
+# Generated verification captures (keep source artwork and test fixtures tracked).
+/verification-output/
+/docs/validation/**/*.png
+/docs/validation/**/*.jpg
+/docs/validation/**/*.jpeg
+/docs/validation/**/*.webp
+/docs/validation/**/*.gif
+/docs/validation/**/*.bmp
+/docs/validation/**/*.avif
+/docs/validation/**/*.tif
+/docs/validation/**/*.tiff
+/docs/validation/**/*.PNG
+/docs/validation/**/*.JPG
+/docs/validation/**/*.JPEG
+/docs/validation/**/*.WEBP
+/docs/validation/**/*.GIF

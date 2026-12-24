@@ -46,3 +46,7 @@ The Codex command that worked, with the prompt on stdin, asking it to use the bu
 ```bash
 codex exec --skip-git-repo-check -s workspace-write -C <repo> -o LASTMSG.txt -
 ```
+
+## Archived validation captures
+
+The three [map-art validation captures](https://github.com/cwchanap/scorpius/tree/f4a934796b43592946910a0519b7d20bbe7ecd6a/docs/validation/map-art) remain available at the pre-cleanup commit. Future generated screenshots belong under ignored `verification-output/` or `test_output/`.
