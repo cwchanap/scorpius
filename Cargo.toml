@@ -24,6 +24,8 @@ required-features = ["ui-capture"]
 test = false
 
 [profile.dev]
+# Keep file:line panic backtraces without full variable/type debug info.
+debug = "line-tables-only"
 opt-level = 1
 
 [profile.dev.package."*"]
