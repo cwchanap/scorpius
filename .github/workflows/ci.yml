@@ -4,9 +4,11 @@ on:
   push:
     branches: [main]
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
 
 jobs:
   build-lint:
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.draft == false }}
     name: Build + lint
     runs-on: ubuntu-latest
     permissions:
@@ -25,6 +27,7 @@ jobs:
       - run: cargo build --release
 
   unit-test:
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.draft == false }}
     name: Unit test
     runs-on: ubuntu-latest
     permissions:
@@ -48,6 +51,7 @@ jobs:
           use_oidc: true
 
   e2e-rendered:
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.draft == false }}
     name: Rendered E2E
     runs-on: ubuntu-latest
     permissions:
